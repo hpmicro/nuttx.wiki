@@ -9,4 +9,4 @@ Welcome to the nuttx wiki!
 
     - nuttx/arch/risc-v/include/hpmicro
     - nuttx/arch/risc-v/src/hpmicro
-    - nuttx/boards/risc-v/hpmicro/hpm6750evk2-with-hpmsdk（Has README.txt）
+    - nuttx/boards/risc-v/hpmicro/hpm6750evk2-sdk（Has README.txt）
